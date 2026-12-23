@@ -1,4 +1,4 @@
 :HL["/CE-3D-ROBOTICS-SITE/_next/static/chunks/2r6eh4zjl-umj.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"configure","h":96,"c":"$Q2"}]]
-0:{"b":"8J1nmdqjNcGjLgo-SjBtY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"P0i6pkbyk9lS4CmmGkM0b","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
